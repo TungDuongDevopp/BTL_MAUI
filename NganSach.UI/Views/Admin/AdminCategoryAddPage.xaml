@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NganSach.UI.Views.Admin.AdminCategoryAddPage"
+             Title="AdminCategoryAdd">
+    <ScrollView Padding="25">
+
+        <VerticalStackLayout Spacing="20">
+
+            <!-- Header -->
+            <Frame Padding="20"
+                   Margin="0,0,0,20"
+                   CornerRadius="20"
+                   BackgroundColor="#ffffff"
+                   HasShadow="True">
+
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Thêm Danh Mục"
+                           FontSize="32"
+                           FontAttributes="Bold"
+                           TextColor="#4f46e5"
+                           HorizontalTextAlignment="Center"
+                           />
+
+                    <Label Text="Điền thông tin bên dưới để thêm danh mục mới"
+                           FontSize="16"
+                           TextColor="Gray"
+                           HorizontalTextAlignment="Center"/>
+                </VerticalStackLayout>
+
+            </Frame>
+
+            <!-- FORM -->
+            <Frame Padding="20"
+                   BackgroundColor="White"
+                   CornerRadius="20"
+                   HasShadow="True">
+
+                <VerticalStackLayout Spacing="16">
+
+                    <!-- Tên -->
+                    <Label Text="Tên danh mục" 
+                           FontAttributes="Bold"/>
+                    <Entry Placeholder="Nhập tên danh mục..."
+                           Text="{Binding TenDanhMuc}"
+                           BackgroundColor="#F3F4F6"
+                           TextColor="#0f172a"/>
+
+                    <!-- Loại -->
+                    <Label Text="Loại" FontAttributes="Bold"/>
+                    <Picker Title="Chọn loại"
+                        SelectedItem="{Binding Loai}">
+                        <Picker.Items>
+                            <x:String>THU</x:String>
+                            <x:String>CHI</x:String>
+                        </Picker.Items>
+                    </Picker>
+
+                    <!-- Mô tả -->
+                    <Label Text="Mô tả" FontAttributes="Bold"/>
+                    <Editor Placeholder="Nhập mô tả..."
+                            HeightRequest="120"
+                            Text="{Binding MoTa}"
+                            BackgroundColor="#F3F4F6"
+                            TextColor="#0f172a"/>
+
+                    <!-- Save button -->
+                    <Button Text="Thêm danh mục"
+                            BackgroundColor="#4f46e5"
+                            TextColor="White"
+                            CornerRadius="12"
+                            HeightRequest="50"
+                            Command="{Binding SaveCommand}"/>
+
+                </VerticalStackLayout>
+            </Frame>
+        </VerticalStackLayout>
+
+    </ScrollView>
+</ContentPage>

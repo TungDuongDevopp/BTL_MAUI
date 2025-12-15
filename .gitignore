@@ -1,0 +1,19 @@
+# ===== Visual Studio =====
+.vs/
+
+# ===== .NET / MAUI =====
+bin/
+obj/
+**/bin/
+**/obj/
+
+# ===== MAUI Windows =====
+AppPackages/
+*.appx
+*.msix
+*.msixbundle
+NganSach.app/
+
+# ===== Android =====
+*.apk
+*.aab

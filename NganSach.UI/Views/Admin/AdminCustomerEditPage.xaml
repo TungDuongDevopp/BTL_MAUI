@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NganSach.UI.Views.Admin.AdminCustomerEditPage"
+             Title="Chỉnh sửa đối tượng">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+
+            <Label Text="Chỉnh sửa thông tin đối tượng"
+                   FontAttributes="Bold"
+                   FontSize="20"
+                   HorizontalOptions="Center" />
+
+            <!-- Tên -->
+            <Entry Placeholder="Tên đối tượng"
+                   Text="{Binding Customer.TenDT}" />
+
+            <!-- Loại -->
+            <Entry Placeholder="Loại đối tượng"
+                   Text="{Binding Customer.LoaiDT}" />
+
+            <!-- Số điện thoại -->
+            <Entry Placeholder="Số điện thoại"
+                   Keyboard="Telephone"
+                   Text="{Binding Customer.SoDienThoai}" />
+
+            <!-- Địa chỉ -->
+            <Entry Placeholder="Địa chỉ"
+                   Text="{Binding Customer.DiaChi}" />
+
+            <HorizontalStackLayout Spacing="16" Margin="0,10,0,0">
+                <Button Text="Lưu thay đổi"
+                        BackgroundColor="#007aff"
+                        TextColor="White"
+                        Command="{Binding SaveCommand}" />
+
+                <Button Text="Hủy"
+                        BackgroundColor="Gray"
+                        TextColor="White"
+                        Command="{Binding CancelCommand}" />
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

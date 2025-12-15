@@ -1,0 +1,119 @@
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="NganSach.UI.Views.LoginPage"
+    BackgroundColor="#EBF3FF">
+
+    <ScrollView>
+
+        <Grid Padding="20"
+              HorizontalOptions="Center">
+
+            <Grid.WidthRequest>
+                <OnPlatform x:TypeArguments="x:Double">
+                    <On Platform="Android" Value="330" />
+                    <On Platform="iOS" Value="330" />
+                    <On Platform="WinUI" Value="520" />
+                </OnPlatform>
+            </Grid.WidthRequest>
+
+            <VerticalStackLayout Spacing="30"
+                                 VerticalOptions="Center">
+
+                <!-- Title -->
+                <Label Text="Quản Lý Thu Chi"
+                       FontSize="30"
+                       TextColor="#1E3A8A"
+                       HorizontalOptions="Center"
+                       FontAttributes="Bold"/>
+
+                <Label Text="Chào mừng trở lại"
+                       FontSize="20"
+                       HorizontalOptions="Center"
+                       TextColor="#3B82F6"/>
+
+                <!-- Glass Card -->
+                <Frame Padding="20"
+                       CornerRadius="25"
+                       BackgroundColor="#FFFFFF"
+                       HasShadow="True"
+                       BorderColor="#FFFFFF">
+
+                    <Frame.Shadow>
+                        <Shadow Brush="#3B82F650"
+                                Offset="0,10"
+                                Radius="25"
+                                Opacity="0.4"/>
+                    </Frame.Shadow>
+
+                    <VerticalStackLayout Spacing="20">
+
+                        <!-- Username -->
+                        <VerticalStackLayout Spacing="10">
+                           
+                            <Label Text="Tên đăng nhập"
+                                   FontSize="14"
+                                   TextColor="#1E3A8A"/>
+
+                            <Frame CornerRadius="10"
+                                   BackgroundColor="#FFFFFF"
+                                   Padding="0">
+
+                                <Entry Placeholder="Nhập tên đăng nhập"
+                               PlaceholderColor="#9CA3AF"
+                               TextColor="#1E3A8A"
+                               HeightRequest="45"
+                               Text="{Binding Username}" /> 
+                            </Frame>
+                        </VerticalStackLayout>
+
+                        <!-- Password -->
+                        <VerticalStackLayout Spacing="10" >
+                            <Label Text="Mật khẩu"
+                                   FontSize="14"
+                                   TextColor="#1E3A8A"/>
+
+                            <Frame CornerRadius="10"
+                                   BackgroundColor="#FFFFFF"
+                                   Padding="0">
+
+                                <Entry Placeholder="Nhập mật khẩu"
+                                   IsPassword="{Binding IsPasswordHidden}"
+                                   PlaceholderColor="#9CA3AF"
+                                   TextColor="#1E3A8A"
+                                   HeightRequest="45"
+                                   Text="{Binding Password}" /> 
+                            </Frame>
+                        </VerticalStackLayout>
+
+                        <Label Text="Quên mật khẩu?"
+                               HorizontalOptions="End"
+                               TextColor="#3B82F6"
+                               FontSize="13"/>
+
+                        <Button Text="Đăng Nhập"
+                                BackgroundColor="#3B82F6"
+                                TextColor="White"
+                                CornerRadius="12"
+                                HeightRequest="50"
+                                FontAttributes="Bold"
+                                Command="{Binding LoginCommand}"
+                                />
+
+                    </VerticalStackLayout>
+
+                </Frame>
+
+                <!-- Register -->
+                <HorizontalStackLayout HorizontalOptions="Center" Spacing="5">
+                    <Label Text="Chưa có tài khoản?" TextColor="#1E3A8A"/>
+                    <Label Text="Đăng ký" TextColor="#3B82F6" FontAttributes="Bold"/>
+                </HorizontalStackLayout>
+
+            </VerticalStackLayout>
+
+        </Grid>
+
+    </ScrollView>
+
+</ContentPage>

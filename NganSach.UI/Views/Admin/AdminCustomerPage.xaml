@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NganSach.UI.Views.Admin.AdminCustomerPage"
+             xmlns:local="clr-namespace:NganSach.UI.Views"
+             Title="AdminCustomerPage"
+             BackgroundColor="#8B79F1">
+    <Grid ColumnDefinitions="240,*">
+
+        <!-- ========================================================= -->
+        <!-- Side bar -->
+        <!-- ========================================================= -->
+        <local:Sidebar />
+        <!-- ========================================================= -->
+        <!-- MAIN CONTENT -->
+        <!-- ========================================================= -->
+        <ScrollView Grid.Column="1" Padding="25">
+            <VerticalStackLayout Spacing="26">
+
+                <!-- Title -->
+                <Frame Margin="20,0,20,20"
+                     Padding="20"
+                     CornerRadius="20"
+                     BackgroundColor="#8B79F1"
+                     HasShadow="True"
+                     BorderColor="Transparent">
+
+                    <VerticalStackLayout Spacing="20"  >
+
+                        <!-- Title -->
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="Quản Lý Đối Tượng"
+                                 FontSize="40"
+                                 FontAttributes="Bold"
+                                 FontFamily="InterExtraBold"
+                                 TextColor="#ffffff"
+                                 HorizontalTextAlignment="Center"/>
+
+                            <Label Text="Quản lý thông tin khách hàng và đối tác"
+                             FontSize="18"
+                             TextColor="#ffffff"
+                             HorizontalTextAlignment="Center"/>
+                        </VerticalStackLayout>
+
+                        <!-- Stats Cards -->
+                        <Grid ColumnDefinitions="*,*,*,*" ColumnSpacing="14">
+
+                            <!-- Tổng đối tượng -->
+                            <Frame Grid.Column="0" CornerRadius="18" Padding="16"
+                                 BackgroundColor="#f8fafc"
+                                 HasShadow="False"
+                                 BorderColor="Transparent">
+
+                                <VerticalStackLayout Spacing="12"
+                                   HorizontalOptions="Center"
+                                   VerticalOptions="Center">
+
+                                    <!-- Icon section -->
+                                    <Frame Padding="10"
+                                         HeightRequest="60"
+                                         WidthRequest="60"
+                                         CornerRadius="15"
+                                         BackgroundColor="#ede9fe"
+                                         HasShadow="False"
+                                         BorderColor="Transparent"
+                                         HorizontalOptions="Center"
+                                        VerticalOptions="Center">
+                                        <Label Text="📊"
+                                             FontSize="28"
+                                             HorizontalOptions="Center"
+                                             VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Text section -->
+                                    <Label Text="Tổng đối tượng"
+                                         FontSize="14"
+                                         TextColor="#64748b"
+                                         HorizontalOptions="Center"/>
+
+                                    <Label Text="156"
+                                         FontSize="26"
+                                         FontAttributes="Bold"
+                                         FontFamily="InterExtraBold"
+                                         TextColor="#0f172a"
+                                         HorizontalOptions="Center"/>
+
+                                    <Label Text="↑ 15 so với tháng trước"
+                                         FontSize="13"
+                                         TextColor="#22c55e"
+                                         HorizontalOptions="Center"/>
+                                </VerticalStackLayout>
+                            </Frame>
+
+                            <!-- Khách hàng-->
+                            <Frame Grid.Column="1" CornerRadius="18" Padding="16"
+                                  BackgroundColor="#f8fafc"
+                                  HasShadow="False"
+                                  BorderColor="Transparent">
+
+                                <VerticalStackLayout Spacing="12"
+                                    HorizontalOptions="Center"
+                                    VerticalOptions="Center">
+
+                                    <!-- Icon section -->
+                                    <Frame Padding="10"
+                                          HeightRequest="60"
+                                          WidthRequest="60"
+                                          CornerRadius="15"
+                                          BackgroundColor="#dbeafe"
+                                          HasShadow="False"
+                                          BorderColor="Transparent"
+                                          HorizontalOptions="Center"
+                                          VerticalOptions="Center">
+                                        <Label Text="👥"
+                                          FontSize="28"
+                                          HorizontalOptions="Center"
+                                          VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Text section -->
+                                    <Label Text="Khách hàng"
+                                      FontSize="14"
+                                      TextColor="#64748b"
+                                      HorizontalOptions="Center"/>
+                                    <Label Text="89"
+                                      FontSize="26"
+                                      FontAttributes="Bold"
+                                      FontFamily="InterExtraBold"
+                                      TextColor="#0f172a"
+                                      HorizontalOptions="Center"/>
+                                    <Label Text="↓ 4 người so với tháng trước"
+                                      FontSize="13"
+                                      TextColor="#ef4444"
+                                      HorizontalOptions="Center"/>
+                                </VerticalStackLayout>
+                            </Frame>
+
+
+                            <!-- Nhà cung cấp-->
+
+                            <Frame Grid.Column="2" CornerRadius="18" Padding="16"
+                               BackgroundColor="#ffffff"
+                               HasShadow="False"
+                               BorderColor="Transparent">
+
+                                <VerticalStackLayout Spacing="12"
+                                     HorizontalOptions="Center"
+                                     VerticalOptions="Center">
+
+                                    <!-- Icon section -->
+                                    <Frame Padding="10"
+                                       HeightRequest="60"
+                                       WidthRequest="60"
+                                       CornerRadius="15"
+                                       BackgroundColor="#dcfce7"
+                                       HasShadow="False"
+                                       BorderColor="Transparent"
+                                       HorizontalOptions="Center"
+                                       VerticalOptions="Center">
+                                        <Label Text="🤝"
+                                       FontSize="28"
+                                       HorizontalOptions="Center"
+                                       VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Text section -->
+                                    <Label Text="Nhà cung cấp"
+                                       FontSize="14"
+                                       TextColor="#64748b"
+                                       HorizontalOptions="Center"/>
+
+                                    <Label Text="114"
+                                       FontSize="26"
+                                       FontAttributes="Bold"
+                                       FontFamily="InterExtraBold"
+                                       TextColor="#0f172a"
+                                       HorizontalOptions="Center"/>
+                                    <Label Text="↑ Tăng 10 so với tháng trước"
+                                       FontSize="13"
+                                       TextColor="#22c55e"
+                                       HorizontalOptions="Center"/>
+                                </VerticalStackLayout>
+                            </Frame>
+
+                            <!-- Đối tác-->
+
+                            <Frame Grid.Column="3" CornerRadius="18" Padding="16"
+                                BackgroundColor="#f8fafc"
+                                HasShadow="False"
+                                BorderColor="Transparent">
+
+                                <VerticalStackLayout Spacing="12"
+                                      HorizontalOptions="Center"
+                                      VerticalOptions="Center">
+
+                                    <!-- Icon section -->
+                                    <Frame Padding="10"
+                                        HeightRequest="60"
+                                        WidthRequest="60"
+                                        CornerRadius="15"
+                                        BackgroundColor="#fed7aa"
+                                        HasShadow="False"
+                                        BorderColor="Transparent"
+                                        HorizontalOptions="Center"
+                                        VerticalOptions="Center">
+                                        <Label Text="💼"
+                                            FontSize="28"
+                                            HorizontalOptions="Center"
+                                            VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Text section -->
+                                    <Label Text="Đối tác"
+                                        FontSize="14"
+                                        TextColor="#64748b"
+                                        HorizontalOptions="Center"/>
+
+                                    <Label Text="22"
+                                        FontSize="26"
+                                        FontAttributes="Bold"
+                                        FontFamily="InterExtraBold"
+                                        TextColor="#0f172a"
+                                        HorizontalOptions="Center"/>
+                                    <Label Text="↓ giảm 6 so với tháng trước"
+                                        FontSize="13"
+                                        TextColor="#ef4444"
+                                        HorizontalOptions="Center"/>
+                                </VerticalStackLayout>
+                            </Frame>
+
+                        </Grid>
+
+
+
+                    </VerticalStackLayout>
+
+
+                </Frame>
+
+                <Frame
+                  Margin="40,-40,40,40"
+                  Padding="0"
+                  CornerRadius="20"
+                  BackgroundColor="#ffffff"
+                  HasShadow="True"
+                  BorderColor="Transparent">
+                    <VerticalStackLayout Padding="20" Margin="20">
+                        <!-- Thanh search-->
+                        <Grid ColumnDefinitions="Auto,*,Auto,Auto"
+                         ColumnSpacing="16">
+
+                            <!-- LABEL BÊN TRÁI -->
+                            <Label Grid.Column="0"
+                                Text="Danh sách đối tượng"
+                                FontSize="26"
+                                FontFamily="InterExtraBold"
+                                VerticalOptions="Center"
+                                FontAttributes="Bold"
+                                TextColor="#0f172a"
+                                Margin="0,0,40,0"/>
+
+                            <!-- SEARCH BAR -->
+                            <Frame Grid.Column="1"
+                                Padding="0"
+                                CornerRadius="10"
+                                BackgroundColor="White"
+                                BorderColor="#D5D9E2"
+                                HasShadow="False">
+
+                                <Grid ColumnDefinitions="Auto,*"
+                                VerticalOptions="Center">
+
+                                    <Label Text="🔍"
+                                        FontSize="16"
+                                        Margin="8,0,0,0"
+                                        VerticalOptions="Center"/>
+
+                                    <Entry Grid.Column="1"
+                                        Placeholder="Tìm kiếm…"
+                                        FontSize="14"
+                                        TextColor="Black"
+                                        PlaceholderColor="#999999"
+                                        BackgroundColor="Transparent"
+                                        VerticalOptions="Center"
+                                        Margin="8,0,0,0"/>
+                                </Grid>
+                            </Frame>
+
+                            <!-- Add -->
+                            <Button Grid.Column="2"
+                                 Text="Add"
+                                 HeightRequest="45"
+                                 FontAttributes="Bold"
+                                 BackgroundColor="#4f46e5"
+                                 TextColor="White"
+                                 CornerRadius="10"
+                                 Padding="20,0"
+                                  Clicked="OnAddClicked"/>
+
+                            <!-- BUTTON -->
+                            <Button Grid.Column="3"
+                                 Text="Filter"
+                                 HeightRequest="45"
+                                 FontAttributes="Bold"
+                                 BackgroundColor="#4f46e5"
+                                 TextColor="White"
+                                 CornerRadius="10"
+                                 Padding="20,0"/>
+                        </Grid>
+
+                        <!--Header-->
+
+                        <Frame Padding="8"
+                             BackgroundColor="#Ffffff"
+                             BorderColor="Transparent"
+                             CornerRadius="12"
+                             HasShadow="False"
+                            Margin="0,20,0,0">
+
+                            <Grid ColumnDefinitions="1*,1.5*,1.5*,2*,3*,2*">
+
+                                <Label Text="MÃ DT"   Grid.Column="0"
+                                     FontAttributes="Bold" TextColor="#0f172a"
+                                     HorizontalTextAlignment="Center"
+                                     VerticalTextAlignment="Center"/>
+
+                                <Label Text="TÊN DT"    Grid.Column="1"
+                                     FontAttributes="Bold" TextColor="#0f172a"
+                                     HorizontalTextAlignment="Center"
+                                     VerticalTextAlignment="Center"/>
+
+                                <Label Text="LOẠI ĐT" Grid.Column="2"
+                                     FontAttributes="Bold" TextColor="#0f172a"
+                                     HorizontalTextAlignment="Center"
+                                     VerticalTextAlignment="Center"/>
+
+                                <Label Text="SDT" Grid.Column="3"
+                                     FontAttributes="Bold" TextColor="#0f172a"
+                                     HorizontalTextAlignment="Center"
+                                     VerticalTextAlignment="Center"/>
+
+                                <Label Text="ĐỊA CHỈ" Grid.Column="4"
+                                     FontAttributes="Bold" TextColor="#0f172a"
+                                     HorizontalTextAlignment="Center"
+                                     VerticalTextAlignment="Center"/>
+                                
+                                <Label Text="THAO TÁC" Grid.Column="5"
+                                     FontAttributes="Bold" TextColor="#0f172a"
+                                     HorizontalTextAlignment="Center"
+                                     VerticalTextAlignment="Center"/>
+
+                            </Grid>
+
+                        </Frame>
+
+                        <!--Data-->
+                        <CollectionView ItemsSource="{Binding Customers}"
+                              Margin="0,10">
+
+                            <CollectionView.ItemTemplate>
+                                <DataTemplate>
+                                    <Frame Padding="14"
+                                        Margin="0,6"
+                                        CornerRadius="12"
+                                        HasShadow="True"
+                                        BackgroundColor="White"
+                                         BorderColor="Transparent">
+
+                                        <Grid ColumnDefinitions="1*,1.5*,1.5*,2*,3*,2*"
+                                         Padding="0">
+
+                                            <Label Text="{Binding MaDT}"
+                                                Grid.Column="0"
+                                                HorizontalTextAlignment="Center"
+                                                  TextColor="#1F2937"/>
+
+                                            <Label Text="{Binding TenDT}"
+                                                    Grid.Column="1"
+                                                    HorizontalTextAlignment="Center"
+                                                    TextColor="#4B5563"/>
+
+                                            <!-- Mật khẩu mã hóa khi hiển thị -->
+                                            <Label Text="{Binding LoaiDT}"
+                                                Grid.Column="2"
+                                                HorizontalTextAlignment="Center"
+                                                TextColor="#1E40AF"
+                                                FontAttributes="Bold"/>
+
+                                            <Label Text="{Binding SoDienThoai}"
+                                                Grid.Column="3"
+                                                HorizontalTextAlignment="Center"
+                                                TextColor="#374151"/>
+
+                                            <Label Text="{Binding DiaChi}"
+                                                Grid.Column="4"
+                                                LineBreakMode="TailTruncation"
+                                                HorizontalTextAlignment="Center"
+                                                TextColor="#4B5563"/>
+
+                                            <HorizontalStackLayout Grid.Column="5"
+                                                Spacing="16"
+                                                HorizontalOptions="Center">
+
+                                                <Label Text="✏️" TextColor="Orange">
+                                                    <Label.GestureRecognizers>
+                                                        <TapGestureRecognizer
+                                                             Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, 
+                                                             Path=BindingContext.EditCommand}"
+                                                             CommandParameter="{Binding}" />
+                                                    </Label.GestureRecognizers>
+                                                </Label>
+
+                                                <Label Text="🗑️" TextColor="Red">
+                                                    <Label.GestureRecognizers>
+                                                        <TapGestureRecognizer
+                                                            Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}},
+                                                            Path=BindingContext.DeleteCommand}"
+                                                            CommandParameter="{Binding}" />
+                                                    </Label.GestureRecognizers>
+                                                </Label>
+
+                                            </HorizontalStackLayout>
+
+                                        </Grid>
+
+                                    </Frame>
+                                </DataTemplate>
+                            </CollectionView.ItemTemplate>
+                        </CollectionView>
+                    </VerticalStackLayout>
+                </Frame>
+
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+    </Grid>
+</ContentPage>

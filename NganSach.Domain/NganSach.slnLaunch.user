@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "..\\NganSach.Api\\NganSach.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\NganSach.UI\\NganSach.UI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

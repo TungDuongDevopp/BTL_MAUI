@@ -1,0 +1,928 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NganSach.UI.Views.User.UserDashboardPage"
+             BackgroundColor="#8B79F1"
+             xmlns:local="clr-namespace:NganSach.UI.Views"
+             Title="UserPage">
+
+    <!-- Layout chính 2 cột -->
+    <Grid ColumnDefinitions="240,*">
+
+        <!-- ========================================================= -->
+        <!-- SIDEBAR (luôn nằm ở cột 0) -->
+        <!-- ========================================================= -->
+        <local:Sidebar Grid.Column="0"/>
+
+        <!-- ========================================================= -->
+        <!-- MAIN CONTENT (luôn nằm ở cột 1) -->
+        <!-- ========================================================= -->
+        <ScrollView Grid.Column="1">
+            <VerticalStackLayout Spacing="20">
+                <!-- ================= HEADER ================= -->
+                <Grid Padding="20" ColumnDefinitions="Auto,*,Auto" BackgroundColor="#EAE6FF" Margin="10,0,0,10" >
+
+                    <!-- Logo -->
+                    <HorizontalStackLayout Grid.Column="0" Spacing="10">
+                        <Frame WidthRequest="44" HeightRequest="44"
+                           CornerRadius="22"
+                           BackgroundColor="#667eea"
+                           Padding="0">
+                            <Label Text="○"
+                           FontSize="20"
+                           TextColor="White"
+                           HorizontalOptions="Center"
+                           VerticalOptions="Center"/>
+                        </Frame>
+
+                        <Label Text="MoneyApp"
+                           FontAttributes="Bold"
+                           FontSize="20"
+                           TextColor="#0f172a"
+                           VerticalOptions="Center"/>
+                    </HorizontalStackLayout>
+
+                    <!-- User -->
+                    <HorizontalStackLayout Grid.Column="2" Spacing="10" HorizontalOptions="End">
+                        <Label Text="Nguyễn Văn A"
+                           VerticalOptions="Center"
+                           TextColor="#0f172a"/>
+
+                        <Frame WidthRequest="36" HeightRequest="36"
+                           CornerRadius="18"
+                           BackgroundColor="#e2e8f0"
+                           Padding="0">
+                            <Label Text="NA"
+                           HorizontalOptions="Center"
+                           VerticalOptions="Center"/>
+                        </Frame>
+                    </HorizontalStackLayout>
+
+                </Grid>
+
+                <!-- ================= HERO SECTION ================= -->
+                <Frame Margin="20,0,20,20"
+                   Padding="20"
+                   CornerRadius="20"
+                   BackgroundColor="#8B79F1"
+                   HasShadow="True"
+                        BorderColor="Transparent">
+
+                    <VerticalStackLayout Spacing="20"  >
+
+                        <!-- Title -->
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="Quản Lý Thu Chi"
+                       FontSize="40"
+                       FontAttributes="Bold"
+                       FontFamily="InterExtraBold"
+                       TextColor="#ffffff"
+                       HorizontalTextAlignment="Center"/>
+
+                            <Label Text="Theo dõi tài chính của khoa CNTT một cách dễ dàng"
+                       FontSize="18"
+                       TextColor="#ffffff"
+                       HorizontalTextAlignment="Center"/>
+                        </VerticalStackLayout>
+
+                        <!-- Stats Cards -->
+                        <Grid ColumnDefinitions="*,*,*" ColumnSpacing="14">
+
+                            <!-- Tổng thu -->
+                            <Frame Grid.Column="0" CornerRadius="18" Padding="16"
+                               BackgroundColor="#f8fafc"
+                               HasShadow="False"
+                               BorderColor="Transparent">
+
+                                <VerticalStackLayout Spacing="12"
+                                     HorizontalOptions="Center"
+                                     VerticalOptions="Center">
+
+                                    <!-- Icon section -->
+                                    <Frame Padding="10"
+                                       HeightRequest="60"
+                                       WidthRequest="60"
+                                       CornerRadius="15"
+                                       BackgroundColor="#dcfce7"
+                                       HasShadow="False"
+                                       BorderColor="Transparent"
+                                       HorizontalOptions="Center"
+                                       VerticalOptions="Center">
+                                        <Label Text="💰"
+                                           FontSize="28"
+                                           HorizontalOptions="Center"
+                                           VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Text section -->
+                                    <Label Text="Tổng thu"
+                                       FontSize="14"
+                                       TextColor="#64748b"
+                                       HorizontalOptions="Center"/>
+
+                                    <Label Text="2.5 tỷ"
+                                       FontSize="26"
+                                       FontAttributes="Bold"
+                                       FontFamily="InterExtraBold"
+                                       TextColor="#0f172a"
+                                       HorizontalOptions="Center"/>
+
+                                    <Label Text="↑ 15.2% so với kỳ trước"
+                                       FontSize="13"
+                                       TextColor="#22c55e"
+                                       HorizontalOptions="Center"/>
+                                </VerticalStackLayout>
+                            </Frame>
+
+                            <!-- Tổng chi -->
+                            <Frame Grid.Column="1" CornerRadius="18" Padding="16"
+                                BackgroundColor="#f8fafc"
+                                HasShadow="False"
+                                BorderColor="Transparent">
+
+                                <VerticalStackLayout Spacing="12"
+                                      HorizontalOptions="Center"
+                                      VerticalOptions="Center">
+
+                                    <!-- Icon section -->
+                                    <Frame Padding="10"
+                                        HeightRequest="60"
+                                        WidthRequest="60"
+                                        CornerRadius="15"
+                                        BackgroundColor="#fee2e2"
+                                        HasShadow="False"
+                                        BorderColor="Transparent"
+                                        HorizontalOptions="Center"
+                                        VerticalOptions="Center">
+                                        <Label Text="💸"
+                                            FontSize="28"
+                                            HorizontalOptions="Center"
+                                            VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Text section -->
+                                    <Label Text="Tổng chi"
+                                        FontSize="14"
+                                        TextColor="#64748b"
+                                        HorizontalOptions="Center"/>
+                                    <Label Text="18.2M"
+                                        FontSize="26"
+                                        FontAttributes="Bold"
+                                        FontFamily="InterExtraBold"
+                                        TextColor="#0f172a"
+                                        HorizontalOptions="Center"/>
+                                    <Label Text="↓ 8.5% so với kỳ trước"
+                                        FontSize="13"
+                                        TextColor="#ef4444"
+                                        HorizontalOptions="Center"/>
+                                </VerticalStackLayout>
+                            </Frame>
+
+
+                            <!-- Còn lại-->
+
+                            <Frame Grid.Column="3" CornerRadius="18" Padding="16"
+                                 BackgroundColor="#f8fafc"
+                                 HasShadow="False"
+                                 BorderColor="Transparent">
+
+                                <VerticalStackLayout Spacing="12"
+                                   HorizontalOptions="Center"
+                                   VerticalOptions="Center">
+
+                                    <!-- Icon section -->
+                                    <Frame Padding="10"
+                                         HeightRequest="60"
+                                         WidthRequest="60"
+                                         CornerRadius="15"
+                                         BackgroundColor="#dcfce7"
+                                         HasShadow="False"
+                                         BorderColor="Transparent"
+                                         HorizontalOptions="Center"
+                                         VerticalOptions="Center">
+                                        <Label Text="🎯"
+                                             FontSize="28"
+                                             HorizontalOptions="Center"
+                                             VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Text section -->
+                                    <Label Text="Ngân sách còn lại"
+                                         FontSize="14"
+                                         TextColor="#64748b"
+                                         HorizontalOptions="Center"/>
+
+                                    <Label Text="707.3M"
+                                         FontSize="26"
+                                         FontAttributes="Bold"
+                                         FontFamily="InterExtraBold"
+                                         TextColor="#0f172a"
+                                         HorizontalOptions="Center"/>
+                                    <Label Text="↑ 28.6% so với kỳ trước"
+                                         FontSize="13"
+                                         TextColor="#22c55e"
+                                         HorizontalOptions="Center"/>
+                                </VerticalStackLayout>
+                            </Frame>
+
+                        </Grid>
+
+                        <!-- Action buttons -->
+                        <HorizontalStackLayout Spacing="16" HorizontalOptions="Center">
+                          
+                            <Button Text="Xem phiếu thu chi"
+                                    CornerRadius="12"
+                                    Padding="14,10"
+                                    BackgroundColor="#4f46e5"
+                                    TextColor="White"
+                                    FontSize="14"
+                                    Clicked="ReadCategories_Clicked"/>
+
+                            <Button Text="Xem danh mục thu chi"
+                                    CornerRadius="12"
+                                    Padding="14,10"
+                                    BackgroundColor="#ffffff"
+                                    TextColor="#1e293b"
+                                    FontSize="14"
+                                    Clicked="ReadReceipts_Clicked"/>
+
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </Frame>
+                
+                <!-- ================= MAIN CONTENT ================= -->
+                <Frame
+                    Margin="40,-40,40,40"
+                    Padding="0"
+                    CornerRadius="20"
+                    BackgroundColor="#ffffff"
+                    HasShadow="True"
+                    BorderColor="Transparent">
+
+                    <VerticalStackLayout Padding="20" Spacing="20">
+
+                        <!-- Title -->
+                        <Label
+                            Text="Giao dịch gần đây"
+                            FontSize="24"
+                            FontAttributes="Bold"
+                            TextColor="#0f172a"/>
+
+                        <!-- Tabs -->
+                        <HorizontalStackLayout Spacing="10" HorizontalOptions="End">
+                            <Button Text="Tất cả"
+                                MinimumWidthRequest="80"
+                              
+                                CornerRadius="10"
+                                BackgroundColor="#4f46e5"
+                                TextColor="White"/> 
+
+                            <Button Text="Thu"
+                                MinimumWidthRequest="80"
+                                CornerRadius="10"
+                                BackgroundColor="#f1f5f9"
+                                TextColor="#0f172a"/>
+
+                            <Button Text="Chi"
+                                MinimumWidthRequest="80"
+                                CornerRadius="10"
+                                BackgroundColor="#f1f5f9"
+                                TextColor="#0f172a"/>
+                        </HorizontalStackLayout>
+
+
+                        <!-- LIST -->
+                        <VerticalStackLayout Spacing="16">
+
+                            <!-- ITEM 1 -->
+                            <Frame CornerRadius="18" Padding="18" BackgroundColor="#F0FDFA" HasShadow="True" BorderColor="Transparent">
+                                <Grid ColumnDefinitions="Auto,*,Auto">
+
+                                    <!-- Icon -->
+                                    <Frame Padding="10"
+                                        HeightRequest="60"
+                                        WidthRequest="60"
+                                        CornerRadius="15"
+                                        BackgroundColor="#dcfce7"
+                                        Margin="0,0,20,0"
+                                        HasShadow="False"
+                                        BorderColor="Transparent"
+                                        HorizontalOptions="Center"
+                                        VerticalOptions="Center">
+                                        <Label Text="💰"
+                                            FontSize="28"
+                                            HorizontalOptions="Center"
+                                            VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Middle -->
+                                    <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center">
+                                        <Label
+                                            Text="Ngân sách cấp quý IV"
+                                            FontSize="16"
+                                            FontAttributes="Bold"
+                                            TextColor="#0f172a"/>
+
+                                        <HorizontalStackLayout Spacing="20">
+                                            <Label Text="📅 01/12/2024" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="👤 Phòng Tài chính" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="🏷 PTC-2024-456" FontSize="13" TextColor="#64748b"/>
+                                        </HorizontalStackLayout>
+                                    </VerticalStackLayout>
+
+                                    <!-- Right -->
+                                    <VerticalStackLayout Grid.Column="2" HorizontalOptions="End" VerticalOptions="Center">
+                                        <Label Text="+500.000.000đ"
+                                           FontSize="20"
+                                           FontAttributes="Bold"
+                                           FontFamily="InterExtraBold"
+                                           TextColor="#22c55e"
+                                           HorizontalTextAlignment="End"/>
+
+                                        <Frame Padding="6,2" BackgroundColor="#D1FAE5" CornerRadius="6" WidthRequest="100" BorderColor="Transparent" >
+                                            <Label Text="Đã duyệt" FontSize="13" TextColor="#047857" Padding="10,2" HorizontalTextAlignment="Center" />
+                                        </Frame>
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Frame>
+                            
+                            <!-- ITEM 2 -->
+                            <Frame CornerRadius="18" Padding="18" BackgroundColor="#F0FDFA" HasShadow="True" BorderColor="Transparent">
+                                <Grid ColumnDefinitions="Auto,*,Auto">
+
+                                    <!-- Icon -->
+                                    <Frame Padding="10"
+                                         HeightRequest="60"
+                                         WidthRequest="60"
+                                         CornerRadius="15"
+                                         BackgroundColor="#dcfce7"
+                                         Margin="0,0,20,0"
+                                         HasShadow="False"
+                                         BorderColor="Transparent"
+                                         HorizontalOptions="Center"
+                                         VerticalOptions="Center">
+                                        <Label Text="🎓"
+                                             FontSize="28"
+                                             HorizontalOptions="Center"
+                                             VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Middle -->
+                                    <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center">
+                                        <Label
+                                             Text="Thu học phí sinh viên K19"
+                                             FontSize="16"
+                                             FontAttributes="Bold"
+                                             TextColor="#0f172a"/>
+
+                                        <HorizontalStackLayout Spacing="20">
+                                            <Label Text="📅 28/11/2024" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="👤 Phòng Đào tạo" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="🏷 PDT-2024-455" FontSize="13" TextColor="#64748b"/>
+                                        </HorizontalStackLayout>
+                                    </VerticalStackLayout>
+
+                                    <!-- Right -->
+                                    <VerticalStackLayout Grid.Column="2" HorizontalOptions="End" VerticalOptions="Center">
+                                        <Label Text="+320.000.000đ"
+                                            FontSize="20"
+                                            FontAttributes="Bold"
+                                            FontFamily="InterExtraBold"
+                                            TextColor="#22c55e"
+                                            HorizontalTextAlignment="End"/>
+
+                                        <Frame Padding="6,2" BackgroundColor="#dbeafe" CornerRadius="6" WidthRequest="120" BorderColor="Transparent" >
+                                            <Label Text="Hoàn thành" FontSize="13" TextColor="#0284c7" Padding="10,2" HorizontalTextAlignment="Center" />
+                                        </Frame>
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Frame>
+
+                            <!-- ITEM 3 -->
+                            <Frame CornerRadius="18" Padding="18" BackgroundColor="#F0FDFA" HasShadow="True" BorderColor="Transparent">
+                                <Grid ColumnDefinitions="Auto,*,Auto">
+
+                                    <!-- Icon -->
+                                    <Frame Padding="10"
+                                         HeightRequest="60"
+                                         WidthRequest="60"
+                                         CornerRadius="15"
+                                         BackgroundColor="#fee2e2"
+                                         Margin="0,0,20,0"
+                                         HasShadow="False"
+                                         BorderColor="Transparent"
+                                         HorizontalOptions="Center"
+                                         VerticalOptions="Center">
+                                        <Label Text="👨‍🏫"
+                                             FontSize="28"
+                                             HorizontalOptions="Center"
+                                             VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Middle -->
+                                    <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center">
+                                        <Label
+                                             Text="Lương giảng viên tháng 11"
+                                             FontSize="16"
+                                             FontAttributes="Bold"
+                                             TextColor="#0f172a"/>
+
+                                        <HorizontalStackLayout Spacing="20">
+                                            <Label Text="📅 25/11/2024" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="👤 Trưởng Khoa" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="🏷 PC-2024-155" FontSize="13" TextColor="#64748b"/>
+                                        </HorizontalStackLayout>
+                                    </VerticalStackLayout>
+
+                                    <!-- Right -->
+                                    <VerticalStackLayout Grid.Column="2" HorizontalOptions="End" VerticalOptions="Center">
+                                        <Label Text="-180.000.000đ"
+                                            FontSize="20"
+                                            FontAttributes="Bold"
+                                            FontFamily="InterExtraBold"
+                                            TextColor="#ef4444"
+                                            HorizontalTextAlignment="End"/>
+
+                                        <Frame Padding="6,2" BackgroundColor="#dbeafe" CornerRadius="6" WidthRequest="120" BorderColor="Transparent" >
+                                            <Label Text="Hoàn thành" FontSize="13" TextColor="#0284c7" Padding="10,2" HorizontalTextAlignment="Center" />
+                                        </Frame>
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Frame>
+
+                            <!-- ITEM 4 -->
+                            <Frame CornerRadius="18" Padding="18" BackgroundColor="#F0FDFA" HasShadow="True" BorderColor="Transparent">
+                                <Grid ColumnDefinitions="Auto,*,Auto">
+
+                                    <!-- Icon -->
+                                    <Frame Padding="10"
+                                         HeightRequest="60"
+                                         WidthRequest="60"
+                                         CornerRadius="15"
+                                         BackgroundColor="#dcfce7"
+                                         Margin="0,0,20,0"
+                                         HasShadow="False"
+                                         BorderColor="Transparent"
+                                         HorizontalOptions="Center"
+                                         VerticalOptions="Center">
+                                        <Label Text="🔬"
+                                             FontSize="28"
+                                             HorizontalOptions="Center"
+                                             VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Middle -->
+                                    <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center">
+                                        <Label
+                                             Text="Dự án nghiên cứu AI"
+                                             FontSize="16"
+                                             FontAttributes="Bold"
+                                             TextColor="#0f172a"/>
+
+                                        <HorizontalStackLayout Spacing="20">
+                                            <Label Text="📅 12/08/2024" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="👤 TS. Nguyễn Văn B" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="🏷 PT-2024-125" FontSize="13" TextColor="#64748b"/>
+                                        </HorizontalStackLayout>
+                                    </VerticalStackLayout>
+
+                                    <!-- Right -->
+                                    <VerticalStackLayout Grid.Column="2" HorizontalOptions="End" VerticalOptions="Center">
+                                        <Label Text="+150.000.000đ"
+                                            FontSize="20"
+                                            FontAttributes="Bold"
+                                            FontFamily="InterExtraBold"
+                                            TextColor="#22c55e"
+                                            HorizontalTextAlignment="End"/>
+
+                                        <Frame Padding="6,2" BackgroundColor="#D1FAE5" CornerRadius="6" WidthRequest="100" BorderColor="Transparent" >
+                                            <Label Text="Đã duyệt" FontSize="13" TextColor="#047857" Padding="10,2" HorizontalTextAlignment="Center" />
+                                        </Frame>
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Frame>
+
+                            <!-- ITEM 5 -->
+                            <Frame CornerRadius="18" Padding="18" BackgroundColor="#F0FDFA" HasShadow="True" BorderColor="Transparent">
+                                <Grid ColumnDefinitions="Auto,*,Auto">
+
+                                    <!-- Icon -->
+                                    <Frame Padding="10"
+                                         HeightRequest="60"
+                                         WidthRequest="60"
+                                         CornerRadius="15"
+                                         BackgroundColor="#fee2e2"
+                                         Margin="0,0,20,0"
+                                         HasShadow="False"
+                                         BorderColor="Transparent"
+                                         HorizontalOptions="Center"
+                                         VerticalOptions="Center">
+                                        <Label Text="💻"
+                                             FontSize="28"
+                                             HorizontalOptions="Center"
+                                             VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Middle -->
+                                    <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center">
+                                        <Label
+                                             Text="Mua máy tính phòng Lab2"
+                                             FontSize="16"
+                                             FontAttributes="Bold"
+                                             TextColor="#0f172a"/>
+
+                                        <HorizontalStackLayout Spacing="20">
+                                            <Label Text="📅 20/01/2024" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="👤 Phó Khoa" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="🏷 PC-2024-087" FontSize="13" TextColor="#64748b"/>
+                                        </HorizontalStackLayout>
+                                    </VerticalStackLayout>
+
+                                    <!-- Right -->
+                                    <VerticalStackLayout Grid.Column="2" HorizontalOptions="End" VerticalOptions="Center">
+                                        <Label Text="-85.000.000đ"
+                                            FontSize="20"
+                                            FontAttributes="Bold"
+                                            FontFamily="InterExtraBold"
+                                            TextColor="#ef4444"
+                                            HorizontalTextAlignment="End"/>
+
+                                        <Frame Padding="6,2" BackgroundColor="#dbeafe" CornerRadius="6" WidthRequest="120" BorderColor="Transparent" >
+                                            <Label Text="Hoàn thành" FontSize="13" TextColor="#0284c7" Padding="10,2" HorizontalTextAlignment="Center" />
+                                        </Frame>
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Frame>
+
+                            <!-- ITEM 6 -->
+                            <Frame CornerRadius="18" Padding="18" BackgroundColor="#F0FDFA" HasShadow="True" BorderColor="Transparent">
+                                <Grid ColumnDefinitions="Auto,*,Auto">
+
+                                    <!-- Icon -->
+                                    <Frame Padding="10"
+                                        HeightRequest="60"
+                                        WidthRequest="60"
+                                        CornerRadius="15"
+                                        BackgroundColor="#dcfce7"
+                                        Margin="0,0,20,0"
+                                        HasShadow="False"
+                                        BorderColor="Transparent"
+                                        HorizontalOptions="Center"
+                                        VerticalOptions="Center">
+                                        <Label Text="🤝"
+                                            FontSize="28"
+                                            HorizontalOptions="Center"
+                                            VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Middle -->
+                                    <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center">
+                                        <Label
+                                            Text="Tài trợ từ FPT Software"
+                                            FontSize="16"
+                                            FontAttributes="Bold"
+                                            TextColor="#0f172a"/>
+
+                                        <HorizontalStackLayout Spacing="20">
+                                            <Label Text="📅 18/11/2024" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="👤 Ban giám hiệu" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="🏷 BGH-2024-158" FontSize="13" TextColor="#64748b"/>
+                                        </HorizontalStackLayout>
+                                    </VerticalStackLayout>
+
+                                    <!-- Right -->
+                                    <VerticalStackLayout Grid.Column="2" HorizontalOptions="End" VerticalOptions="Center">
+                                        <Label Text="+250.000.000đ"
+                                           FontSize="20"
+                                           FontAttributes="Bold"
+                                           FontFamily="InterExtraBold"
+                                           TextColor="#22c55e"
+                                           HorizontalTextAlignment="End"/>
+
+                                        <Frame Padding="6,2" BackgroundColor="#D1FAE5" CornerRadius="6" WidthRequest="100" BorderColor="Transparent" >
+                                            <Label Text="Đã duyệt" FontSize="13" TextColor="#047857" Padding="10,2" HorizontalTextAlignment="Center" />
+                                        </Frame>
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Frame>
+                           
+                            <!-- ITEM 7 -->
+                            <Frame CornerRadius="18" Padding="18" BackgroundColor="#F0FDFA" HasShadow="True" BorderColor="Transparent">
+                                <Grid ColumnDefinitions="Auto,*,Auto">
+
+                                    <!-- Icon -->
+                                    <Frame Padding="10"
+                                       HeightRequest="60"
+                                       WidthRequest="60"
+                                       CornerRadius="15"
+                                       BackgroundColor="#fee2e2"
+                                       Margin="0,0,20,0"
+                                       HasShadow="False"
+                                       BorderColor="Transparent"
+                                       HorizontalOptions="Center"
+                                       VerticalOptions="Center">
+                                        <Label Text="🎉"
+                                           FontSize="28"
+                                           HorizontalOptions="Center"
+                                           VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Middle -->
+                                    <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center">
+                                        <Label
+                                           Text="Tổ chức ngày thành lập khoa CNTT"
+                                           FontSize="16"
+                                           FontAttributes="Bold"
+                                           TextColor="#0f172a"/>
+                                        <HorizontalStackLayout Spacing="20">
+                                            <Label Text="📅 22/11/2024" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="👤 Ban tổ chức" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="🏷 BCH-2024-106" FontSize="13" TextColor="#64748b"/>
+                                        </HorizontalStackLayout>
+                                    </VerticalStackLayout>
+
+                                    <!-- Right -->
+                                    <VerticalStackLayout Grid.Column="2" HorizontalOptions="End" VerticalOptions="Center">
+                                        <Label Text="-45.000.000đ"
+                                          FontSize="20"
+                                          FontAttributes="Bold"
+                                          FontFamily="InterExtraBold"
+                                          TextColor="#ef4444"
+                                          HorizontalTextAlignment="End"/>
+
+                                        <Frame Padding="6,2" BackgroundColor="#dbeafe" CornerRadius="6" WidthRequest="120" BorderColor="Transparent" >
+                                            <Label Text="Hoàn thành" FontSize="13" TextColor="#0284c7" Padding="10,2" HorizontalTextAlignment="Center" />
+                                        </Frame>
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Frame>
+
+                            <!-- ITEM 8 -->
+                            <Frame CornerRadius="18" Padding="18" BackgroundColor="#F0FDFA" HasShadow="True" BorderColor="Transparent">
+                                <Grid ColumnDefinitions="Auto,*,Auto">
+
+                                    <!-- Icon -->
+                                    <Frame Padding="10"
+                                        HeightRequest="60"
+                                        WidthRequest="60"
+                                        CornerRadius="15"
+                                        BackgroundColor="#fee2e2"
+                                        Margin="0,0,20,0"
+                                        HasShadow="False"
+                                        BorderColor="Transparent"
+                                        HorizontalOptions="Center"
+                                        VerticalOptions="Center">
+                                        <Label Text="🌐"
+                                            FontSize="28"
+                                            HorizontalOptions="Center"
+                                            VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Middle -->
+                                    <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center">
+                                        <Label
+                                            Text="Cước Internet và Hosting tháng 11"
+                                            FontSize="16"
+                                            FontAttributes="Bold"
+                                            TextColor="#0f172a"/>
+                                        <HorizontalStackLayout Spacing="20">
+                                            <Label Text="📅 01/11/2024" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="👤 Phòng IT" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="🏷 PIT-2024-96" FontSize="13" TextColor="#64748b"/>
+                                        </HorizontalStackLayout>
+                                    </VerticalStackLayout>
+
+                                    <!-- Right -->
+                                    <VerticalStackLayout Grid.Column="2" HorizontalOptions="End" VerticalOptions="Center">
+                                        <Label Text="-12.000.000đ"
+                                           FontSize="20"
+                                           FontAttributes="Bold"
+                                           FontFamily="InterExtraBold"
+                                           TextColor="#ef4444"
+                                           HorizontalTextAlignment="End"/>
+
+                                        <Frame Padding="6,2" BackgroundColor="#dbeafe" CornerRadius="6" WidthRequest="120" BorderColor="Transparent" >
+                                            <Label Text="Hoàn thành" FontSize="13" TextColor="#0284c7" Padding="10,2" HorizontalTextAlignment="Center" />
+                                        </Frame>
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Frame>
+
+                            <!-- ITEM 9 -->
+                            <Frame CornerRadius="18" Padding="18" BackgroundColor="#F0FDFA" HasShadow="True" BorderColor="Transparent">
+                                <Grid ColumnDefinitions="Auto,*,Auto">
+
+                                    <!-- Icon -->
+                                    <Frame Padding="10"
+                                        HeightRequest="60"
+                                        WidthRequest="60"
+                                        CornerRadius="15"
+                                        BackgroundColor="#fee2e2"
+                                        Margin="0,0,20,0"
+                                        HasShadow="False"
+                                        BorderColor="Transparent"
+                                        HorizontalOptions="Center"
+                                        VerticalOptions="Center">
+                                        <Label Text="📱"
+                                            FontSize="28"
+                                            HorizontalOptions="Center"
+                                            VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Middle -->
+                                    <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center">
+                                        <Label
+                                            Text="Gia hạn License phần mềm"
+                                            FontSize="16"
+                                            FontAttributes="Bold"
+                                            TextColor="#0f172a"/>
+                                        <HorizontalStackLayout Spacing="20">
+                                            <Label Text="📅 01/01/2024" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="👤 Phòng IT" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="🏷 PIT-2024-96" FontSize="13" TextColor="#64748b"/>
+                                        </HorizontalStackLayout>
+                                    </VerticalStackLayout>
+
+                                    <!-- Right -->
+                                    <VerticalStackLayout Grid.Column="2" HorizontalOptions="End" VerticalOptions="Center">
+                                        <Label Text="-28.000.000đ"
+                                           FontSize="20"
+                                           FontAttributes="Bold"
+                                           FontFamily="InterExtraBold"
+                                           TextColor="#ef4444"
+                                           HorizontalTextAlignment="End"/>
+
+                                        <Frame Padding="6,2" BackgroundColor="#dbeafe" CornerRadius="6" WidthRequest="120" BorderColor="Transparent" >
+                                            <Label Text="Hoàn thành" FontSize="13" TextColor="#0284c7" Padding="10,2" HorizontalTextAlignment="Center" />
+                                        </Frame>
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Frame>
+
+                            <!-- ITEM 10 -->
+                            <Frame CornerRadius="18" Padding="18" BackgroundColor="#F0FDFA" HasShadow="True" BorderColor="Transparent">
+                                <Grid ColumnDefinitions="Auto,*,Auto">
+
+                                    <!-- Icon -->
+                                    <Frame Padding="10"
+                                         HeightRequest="60"
+                                         WidthRequest="60"
+                                         CornerRadius="15"
+                                         BackgroundColor="#fee2e2"
+                                         Margin="0,0,20,0"
+                                         HasShadow="False"
+                                         BorderColor="Transparent"
+                                         HorizontalOptions="Center"
+                                         VerticalOptions="Center">
+                                        <Label Text="🏅"
+                                             FontSize="28"
+                                             HorizontalOptions="Center"
+                                             VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Middle -->
+                                    <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center">
+                                        <Label
+                                             Text="Học bổng sinh viên"
+                                             FontSize="16"
+                                             FontAttributes="Bold"
+                                             TextColor="#0f172a"/>
+                                        <HorizontalStackLayout Spacing="20">
+                                            <Label Text="📅 01/01/2024" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="👤 Phòng Đào tạo" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="🏷 PDT-2024-455" FontSize="13" TextColor="#64748b"/>
+                                        </HorizontalStackLayout>
+                                    </VerticalStackLayout>
+
+                                    <!-- Right -->
+                                    <VerticalStackLayout Grid.Column="2" HorizontalOptions="End" VerticalOptions="Center">
+                                        <Label Text="-98.000.000đ"
+                                            FontSize="20"
+                                            FontAttributes="Bold"
+                                            FontFamily="InterExtraBold"
+                                            TextColor="#ef4444"
+                                            HorizontalTextAlignment="End"/>
+
+                                        <Frame Padding="6,2" BackgroundColor="#dbeafe" CornerRadius="6" WidthRequest="120" BorderColor="Transparent" >
+                                            <Label Text="Hoàn thành" FontSize="13" TextColor="#0284c7" Padding="10,2" HorizontalTextAlignment="Center" />
+                                        </Frame>
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Frame>
+
+
+                            <!-- ITEM 11 -->
+                            <Frame CornerRadius="18" Padding="18" BackgroundColor="#F0FDFA" HasShadow="True" BorderColor="Transparent">
+                                <Grid ColumnDefinitions="Auto,*,Auto">
+
+                                    <!-- Icon -->
+                                    <Frame Padding="10"
+                                         HeightRequest="60"
+                                         WidthRequest="60"
+                                         CornerRadius="15"
+                                         BackgroundColor="#dcfce7"
+                                         Margin="0,0,20,0"
+                                         HasShadow="False"
+                                         BorderColor="Transparent"
+                                         HorizontalOptions="Center"
+                                         VerticalOptions="Center">
+                                        <Label Text="📚"
+                                             FontSize="28"
+                                             HorizontalOptions="Center"
+                                             VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Middle -->
+                                    <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center">
+                                        <Label
+                                             Text="Đào tạo học viên"
+                                             FontSize="16"
+                                             FontAttributes="Bold"
+                                             TextColor="#0f172a"/>
+
+                                        <HorizontalStackLayout Spacing="20">
+                                            <Label Text="📅 01/12/2024" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="👤 Trung tâm DTBD" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="🏷 PBD-2024-222" FontSize="13" TextColor="#64748b"/>
+                                        </HorizontalStackLayout>
+                                    </VerticalStackLayout>
+
+                                    <!-- Right -->
+                                    <VerticalStackLayout Grid.Column="2" HorizontalOptions="End" VerticalOptions="Center">
+                                        <Label Text="+75.000.000đ"
+                                            FontSize="20"
+                                            FontAttributes="Bold"
+                                            FontFamily="InterExtraBold"
+                                            TextColor="#22c55e"
+                                            HorizontalTextAlignment="End"/>
+
+                                        <Frame Padding="6,2" BackgroundColor="#D1FAE5" CornerRadius="6" WidthRequest="100" BorderColor="Transparent" >
+                                            <Label Text="Đã duyệt" FontSize="13" TextColor="#047857" Padding="10,2" HorizontalTextAlignment="Center" />
+                                        </Frame>
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Frame>
+
+
+                            <!-- ITEM 12 -->
+                            <Frame CornerRadius="18" Padding="18" BackgroundColor="#F0FDFA" HasShadow="True" BorderColor="Transparent">
+                                <Grid ColumnDefinitions="Auto,*,Auto">
+
+                                    <!-- Icon -->
+                                    <Frame Padding="10"
+                                         HeightRequest="60"
+                                         WidthRequest="60"
+                                         CornerRadius="15"
+                                         BackgroundColor="#dcfce7"
+                                         Margin="0,0,20,0"
+                                         HasShadow="False"
+                                         BorderColor="Transparent"
+                                         HorizontalOptions="Center"
+                                         VerticalOptions="Center">
+                                        <Label Text="🔧"
+                                             FontSize="28"
+                                             HorizontalOptions="Center"
+                                             VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <!-- Middle -->
+                                    <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center">
+                                        <Label
+                                             Text="Bảo trì nâng cấp hệ thống"
+                                             FontSize="16"
+                                             FontAttributes="Bold"
+                                             TextColor="#0f172a"/>
+
+                                        <HorizontalStackLayout Spacing="20">
+                                            <Label Text="📅 08/08/2024" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="👤 Phòng IT" FontSize="13" TextColor="#64748b"/>
+                                            <Label Text="🏷 PBD-2024-96" FontSize="13" TextColor="#64748b"/>
+                                        </HorizontalStackLayout>
+                                    </VerticalStackLayout>
+
+                                    <!-- Right -->
+                                    <VerticalStackLayout Grid.Column="2" HorizontalOptions="End" VerticalOptions="Center">
+                                        <Label Text="-125.000.000đ"
+                                            FontSize="20"
+                                            FontAttributes="Bold"
+                                            FontFamily="InterExtraBold"
+                                            TextColor="#ef4444"
+                                            HorizontalTextAlignment="End"/>
+
+                                        <Frame Padding="6,2" BackgroundColor="#D1FAE5" CornerRadius="6" WidthRequest="100" BorderColor="Transparent" >
+                                            <Label Text="Đã duyệt" FontSize="13" TextColor="#047857" Padding="10,2" HorizontalTextAlignment="Center" />
+                                        </Frame>
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Frame>
+
+
+                        </VerticalStackLayout>
+                    </VerticalStackLayout>
+                </Frame>
+
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+    </Grid>
+</ContentPage>

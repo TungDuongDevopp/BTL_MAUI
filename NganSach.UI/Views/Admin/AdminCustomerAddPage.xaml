@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NganSach.UI.Views.Admin.AdminCustomerAddPage"
+             Title="Thêm đối tượng">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+
+            <Label Text="Thêm đối tượng"
+                   FontAttributes="Bold"
+                   FontSize="20"
+                   HorizontalOptions="Center" />
+
+            <!-- Tên đối tượng -->
+            <Entry Placeholder="Tên đối tượng"
+                   Text="{Binding NewCustomer.TenDT}" />
+
+            <!-- Loại đối tượng -->
+            <Entry Placeholder="Loại đối tượng (Khách hàng / Nhà cung cấp)"
+                   Text="{Binding NewCustomer.LoaiDT}" />
+
+            <!-- Số điện thoại -->
+            <Entry Placeholder="Số điện thoại"
+                   Keyboard="Telephone"
+                   Text="{Binding NewCustomer.SoDienThoai}" />
+
+            <!-- Địa chỉ -->
+            <Entry Placeholder="Địa chỉ"
+                   Text="{Binding NewCustomer.DiaChi}" />
+
+            <HorizontalStackLayout Spacing="16" Margin="0,10,0,0">
+                <Button Text="Lưu"
+                        BackgroundColor="#007aff"
+                        TextColor="White"
+                        Command="{Binding SaveCommand}" />
+
+                <Button Text="Hủy"
+                        BackgroundColor="Gray"
+                        TextColor="White"
+                        Command="{Binding CancelCommand}" />
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

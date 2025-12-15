@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NganSach.UI.Views.Admin.AdminUserEditPage"
+             Title="Chỉnh sửa người dùng">
+
+    <ScrollView Padding="20">
+        <VerticalStackLayout Spacing="15">
+
+            <Label Text="Chỉnh sửa người dùng"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Entry Placeholder="Họ tên" Text="{Binding User.HoTen}" />
+            <Entry Placeholder="Email" Text="{Binding User.Email}" />
+            <Entry Placeholder="Mã quyền" Text="{Binding User.MaQuyen}" />
+
+            <Button Text="Lưu thay đổi"
+                    BackgroundColor="#4f46e5"
+                    TextColor="White"
+                    CornerRadius="10"
+                    HeightRequest="45"
+                    Command="{Binding SaveCommand}" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
